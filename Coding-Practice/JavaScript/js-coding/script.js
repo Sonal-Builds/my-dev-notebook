@@ -40,3 +40,7 @@ const student3 = new Student('Sam',2000);
 console.log(student1.getName('Amala'))
 Student.PrintMaxYob(student1,student2,student3)
 
+
+
+
+

@@ -1,0 +1,15 @@
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\bin\Debug\net10.0\Day-1.exe
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\bin\Debug\net10.0\Day-1.deps.json
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\bin\Debug\net10.0\Day-1.runtimeconfig.json
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\bin\Debug\net10.0\Day-1.dll
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\bin\Debug\net10.0\Day-1.pdb
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.AssemblyInfoInputs.cache
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.AssemblyInfo.cs
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.csproj.CoreCompileInputs.cache
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.sourcelink.json
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.dll
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\refint\Day-1.dll
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.pdb
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\Day-1.genruntimeconfig.cache
+D:\Sonal\Coding\Personal_Coding\GitHub\My-Dev-Notebook\Backend Learning\CSharpLearning\Day-1\obj\Debug\net10.0\ref\Day-1.dll

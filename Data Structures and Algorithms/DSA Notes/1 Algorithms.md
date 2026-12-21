@@ -39,7 +39,7 @@ console.log(factorial(3))
 
 ```
 
-### <span style="color: blue;">Prime Number</span>
+### Prime Number
 - A prime number is a natural number greater than 1 that has no divisors other than 1 and itself.
 
 ```javascript
@@ -60,7 +60,7 @@ console.log(isPrime(4)) // false
 // Big-O = O(n)
 
 ```
-#### <span style="color: gray;">Optimised Solution</span>
+#### <span style="color: gray">Optimised Solution</span>
 ```javascript
 function isPrime(n) {
     if(n < 2) return false;
@@ -79,3 +79,4 @@ console.log(isPrime(4)) // false
 // Big-O = O(sqrt(n))
 
 ```
+
