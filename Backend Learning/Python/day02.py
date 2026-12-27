@@ -35,3 +35,15 @@ count = 1
 while count <= 5:
     print(count)
     count += 1
+
+print("break and continue")
+
+for i in range(1,6):
+    if i == 3:
+        continue
+    print(i)
+
+print("nested loop")
+for i in range(1,4):
+    for j in range(1,3):
+        print(i,j)
